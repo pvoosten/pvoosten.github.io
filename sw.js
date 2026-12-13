@@ -2,8 +2,8 @@
 // catalogue) in the browser's cache, so it starts offline, e.g. in a theatre without network. The build (vite.config.ts)
 // fills in the version and the page's own files (cached at install); the .NET files are cached when the runtime first
 // loads them (it loads all of them at the first start). A new version starts a new cache and drops the old one.
-const VERSION = '8835c3a7a687';
-const FILES = ["./","./assets/index-B9EOLFof.js","./assets/index-CXp1iZgC.css","./data/fixture_catalog.json","./icon.svg","./index.html","./manifest.webmanifest"];
+const VERSION = 'fe5eea4b4d02';
+const FILES = ["./","./assets/index-BpD1u6QH.js","./assets/index-DY3gn0PI.css","./data/fixture_catalog.json","./icon.svg","./index.html","./manifest.webmanifest"];
 const CACHE = 'kloarte-' + VERSION;
 
 self.addEventListener('install', (event) => {
