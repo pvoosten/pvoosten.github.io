@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "Kloarte.Web",
   "resources": {
-    "hash": "sha256-gbcn5DvmTaPILypjZ/mkVt2JfxEFXXdtaXhaw+yvAEY=",
+    "hash": "sha256-lDsuVC/c1V1OQmSvLnRwpRawFAbDCenHtZvbtFzl/kg=",
     "jsModuleNative": {
       "dotnet.native.8.0.34.cism9v9sh3.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -13,12 +13,12 @@
     },
     "assembly": {
       "BouncyCastle.Cryptography.wasm": "sha256-EqyBhU5YjPzVZmvOWEYtUTJxPAWMbYa6Bb+Bwr47lkY=",
-      "Kloarte.Binding.wasm": "sha256-RZ2mrFUkAdfnD5ofgw/woJ8fn59JKqdZ9JvCaYjOvL8=",
-      "Kloarte.Licensing.wasm": "sha256-YgXjQH6Z7+TMEHuzh+mkqySrPxj0qrQHaWVz2aKfFpI=",
-      "Kloarte.Model.wasm": "sha256-ziarXxkMqewEdlJtUMyaGxBWe2tj1O3Rn1/klQJWE0I=",
-      "Kloarte.Web.wasm": "sha256-EGNNWBfuGU0emrVRj0D5syw9Rrs7AugR9l4vU/WCus4=",
-      "Kloarte.WebBinding.wasm": "sha256-X+fjwp7pkvk/TS4PDWb2FRAgktGbkt6AK1PgJD+KwRY=",
-      "Kloarte.Yaml.wasm": "sha256-y9oAc+aTcK4rpZ3Ymbh8gARK3pc5lIkP3KidPjgq6ZI=",
+      "Kloarte.Binding.wasm": "sha256-U5ZmJNF6/7/R5jOUkCs1Hs17KGhZamz6rZ4VJG2uiCI=",
+      "Kloarte.Licensing.wasm": "sha256-nTrp8Ub427BxtKHovSk9ZToHN6RW/znLt9sVO0AAO/g=",
+      "Kloarte.Model.wasm": "sha256-/o2Q8uAYpz5sMAggc6Wo/6OfsbsBWctr2mu4Trqm/s8=",
+      "Kloarte.Web.wasm": "sha256-/Ah05S2/hYMzrAAy1p6HV6un1NcwEZCG1IOP8As8jvM=",
+      "Kloarte.WebBinding.wasm": "sha256-P90tfAByHExCM4qN2ExfwpCOxmE1B9f5MDNKEnMJJS0=",
+      "Kloarte.Yaml.wasm": "sha256-B/9tx9dFiAfZw6L0qesr18kbVy3XqjhyEZYNjK90+f8=",
       "System.Collections.Concurrent.wasm": "sha256-WcxSuaMcF4t2WvSOIPWfUTvdpz8POafa7I+X8Eoxtpc=",
       "System.Collections.Immutable.wasm": "sha256-yTs/yl6acOkwJjWTmEIiYxQyZNg2JvNpCZJ8yD2VGyw=",
       "System.Collections.NonGeneric.wasm": "sha256-QRnbbwWaRBFmECZ8rW0umM66PuTkAWE7YE1V60XI4co=",
